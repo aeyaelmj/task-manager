@@ -1,0 +1,17 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "titre": "Apprendre React",
+      "description": "Étudier les composants et hooks",
+      "statut": "En cours"
+    },
+    {
+      "titre": "apprendre python",
+      "description": "yy",
+      "statut": "Terminé",
+      "id": "BxudihuYs8o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
